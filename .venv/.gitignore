@@ -1,0 +1,17 @@
+# Файлы с секретами
+.env
+
+# Папки Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Сборки
+dist/
+build/
+*.exe
